@@ -1,0 +1,6 @@
+{
+  "name": "LUMIÈRE Atelier & Fashion",
+  "description": "Modern, classy luxury fashion store featuring interactive moving visuals, dynamic 360 lookbook reels, real-time bespoke garment customizer, virtual AI stylist, and outfit builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
